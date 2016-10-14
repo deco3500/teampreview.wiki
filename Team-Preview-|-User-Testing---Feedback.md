@@ -89,3 +89,9 @@ Added taste test page for more clarity on how the users preferences for movies i
 - Good navigation, not sure how to get back to feed page there is no back home button.
 - Like the movie profile pages.
 - Recommended movies maybe should be emphasized more.
+
+# User Testing / Feedback From Joy
+
+
+
+# User Testing / Feedback From Fatin
