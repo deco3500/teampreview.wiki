@@ -34,6 +34,6 @@
 ### Write Review Page
 ![write review](https://cloud.githubusercontent.com/assets/12963262/19372200/0eb3495a-91fd-11e6-87e4-a7f62643a88c.png)
 
-#Interact With Prototype 
+# Download Balsamiq Prototype 
 Download and interact with our Balsamiq prototype here:
 [prototype1.pdf](https://github.com/deco3500/teampreview/files/528483/prototype1.pdf)
