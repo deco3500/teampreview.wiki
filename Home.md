@@ -1,1 +1,1 @@
-#Welcome to the TeampPreview wiki!
+#Welcome to the TeamPreview wiki!
