@@ -36,4 +36,5 @@
 
 # Download Balsamiq Prototype 
 Download and interact with our Balsamiq prototype here:
-[prototype1.pdf](https://github.com/deco3500/teampreview/files/528483/prototype1.pdf)
+[BalsamiqPrototype.pdf](https://github.com/deco3500/teampreview/files/528487/BalsamiqPrototype.pdf)
+
