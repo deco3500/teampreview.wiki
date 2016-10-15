@@ -130,5 +130,3 @@ Once the participant is ready, begin the tasks:
 7. Ask user to click on either Following, Review History, Profile or arrow for New Released. This task should be accomplished within 5 seconds.
 
 8. Task finished, ask any follow up questions you feel are necessary and thank the user for their participation.
-
-![test protocol table image](14741723_1494685407225159_1697073241_n.png)
