@@ -96,6 +96,15 @@ Added taste test page for more clarity on how the users preferences for movies i
 
 # User Testing / Feedback From Fatin
 
+User was suggesting to have a list of top movies with most reviews and rating, locally and internationally.
+
+In write a review page, user was suggesting to have close ended questions instead of open ended question(s) to remove bias. 
+
+User was suggesting to have rules or characteristic on how and what review can be submitted. Reviews that not meet with the criteria listed will not be published for public to view.
+
+
+
+
 
 
 # User testing for InVision prototype
