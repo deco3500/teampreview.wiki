@@ -131,5 +131,3 @@ Once the participant is ready, begin the tasks:
 
 8. Task finished, ask any follow up questions you feel are necessary and thank the user for their participation.
 
-
-![](![new_ratings](https://cloud.githubusercontent.com/assets/13531180/19175142/14741723_1494685407225159_1697073241_n.png))
