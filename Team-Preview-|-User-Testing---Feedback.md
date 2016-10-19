@@ -91,7 +91,9 @@ Added taste test page for more clarity on how the users preferences for movies i
 - Recommended movies maybe should be emphasized more.
 
 # User Testing / Feedback From Joy
+Users find the design is very easy for them to use, the website flow is good They like how the website can be personalised and provides them movie recommendations based on their interests. Most of the users do not think they will actually use to to follow any reviewers, unless they know each other. Also, they do not understand the algorithm of adjusting review scores, until it has been explained. But they do like unbiased reviews are highlighted on Movie page.
 
+There is no issues with the functionalities on the website, users said that they would prefer "new released movies" and "recommended movies" sections to be emphasised more, but after they understand the purpose of the website, they think it is understandable.
 
 
 # User Testing / Feedback From Fatin
