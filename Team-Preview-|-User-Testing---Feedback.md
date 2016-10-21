@@ -142,4 +142,9 @@ Once the participant is ready, begin the tasks:
 
 8. Task finished, ask any follow up questions you feel are necessary and thank the user for their participation.
 
-![screenshot 375](https://cloud.githubusercontent.com/assets/13569667/19582687/00e49c16-977a-11e6-8ade-b4390787c5a6.png)
+Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
+------------ | --------------------------------------|----------------------
+            | Between 10 to 15 seconds user should be able to sign up an account for the web app.  | 
+             | Tell user to click on the search icon(top half) to search for a movie review. User should be able to search for a movie review in less than 5 seconds. Then, click on the movie title to read the review. |
+
+ 
