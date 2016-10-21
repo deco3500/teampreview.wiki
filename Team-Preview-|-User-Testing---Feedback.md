@@ -151,7 +151,7 @@ Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 0:00:06 | In less than 10 seconds user should be able to submit a movie review.  | 
 0:00:01 | Return to the home screen |
 0:00:08 | Tell user to click on the search icon(bottom half) to search for a movie reviewer. User should be able to search for a movie reviewer within 10 seconds. Then, click on the reviewer name to read more reviews.  | 
-- | Return to home screen |User is not able to return home because of button functionality
+/ | Return to home screen |User is not able to return home because of button functionality
 0:00:05 | Ask user to click on either Following, Review History, Profile or arrow for New Released. This task should be accomplished within 8 seconds.  | 
 - | Task finished, ask any follow up questions you feel are necessary and thank the user for their participation. |
 
@@ -164,7 +164,7 @@ Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 0:00:08 | In less than 10 seconds user should be able to submit a movie review.  | 
 0:00:01 | Return to the home screen |
 0:00:08 | Tell user to click on the search icon(bottom half) to search for a movie reviewer. User should be able to search for a movie reviewer within 10 seconds. Then, click on the reviewer name to read more reviews.  | From here user is not able to go to Homepage straightaway
-- | Return to home screen |User is not able to return home because of button functionality
+/ | Return to home screen |User is not able to return home because of button functionality
 0:00:01 | Ask user to click on either **Following**, Review History, Profile or arrow for New Released. This task should be accomplished within 8 seconds.  | 
 - | Task finished, ask any follow up questions you feel are necessary and thank the user for their participation. |
 
@@ -177,7 +177,7 @@ Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 0:00:05 | In less than 10 seconds user should be able to submit a movie review.  | 
 0:00:01 | Return to the home screen |
 0:00:05 | Tell user to click on the search icon(bottom half) to search for a movie reviewer. User should be able to search for a movie reviewer within 10 seconds. Then, click on the reviewer name to read more reviews.  | 
-- | Return to home screen |User is not able to return home because of button functionality
+/ | Return to home screen |User is not able to return home because of button functionality
 0:00:01 | Ask user to click on either Following, Review History, **Profile** or arrow for New Released. This task should be accomplished within 8 seconds.  | 
 - | Task finished, ask any follow up questions you feel are necessary and thank the user for their participation. |
 
@@ -190,7 +190,7 @@ Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 0:00:08 | In less than 10 seconds user should be able to submit a movie review.  | 
 0:00:01 | Return to the home screen |
 0:00:10 | Tell user to click on the search icon(bottom half) to search for a movie reviewer. User should be able to search for a movie reviewer within 10 seconds. Then, click on the reviewer name to read more reviews.  | 
-- | Return to home screen |User is not able to return home because of button functionality
+/ | Return to home screen |User is not able to return home because of button functionality
 0:00:05 | Ask user to click on either Following, Review History, **Profile** or arrow for New Released. This task should be accomplished within 8 seconds.  | 
 - | Task finished, ask any follow up questions you feel are necessary and thank the user for their participation. |
 
@@ -203,7 +203,7 @@ Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 0:00:08 | In less than 10 seconds user should be able to submit a movie review.  | 
 0:00:01 | Return to the home screen |
 0:00:05 | Tell user to click on the search icon(bottom half) to search for a movie reviewer. User should be able to search for a movie reviewer within 10 seconds. Then, click on the reviewer name to read more reviews.  | 
-- | Return to home screen |User is not able to return home because of button functionality
+/ | Return to home screen |User is not able to return home because of button functionality
 0:00:06 | Ask user to click on either Following, Review History, **Profile** or arrow for New Released. This task should be accomplished within 8 seconds.  | 
 - | Task finished, ask any follow up questions you feel are necessary and thank the user for their participation. |
 
@@ -216,7 +216,7 @@ Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 0:00:09 | In less than 10 seconds user should be able to submit a movie review.  | 
 0:00:01 | Return to the home screen |
 0:00:07 | Tell user to click on the search icon(bottom half) to search for a movie reviewer. User should be able to search for a movie reviewer within 10 seconds. Then, click on the reviewer name to read more reviews.  | 
-- | Return to home screen |User is not able to return home because of button functionality
+/ | Return to home screen |User is not able to return home because of button functionality
 0:00:03 | Ask user to click on either Following, Review History, **Profile** or arrow for New Released. This task should be accomplished within 8 seconds.  | 
 - | Task finished, ask any follow up questions you feel are necessary and thank the user for their participation. |
 
