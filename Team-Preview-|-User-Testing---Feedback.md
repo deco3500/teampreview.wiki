@@ -142,7 +142,8 @@ Once the participant is ready, begin the tasks:
 
 8. Task finished, ask any follow up questions you feel are necessary and thank the user for their participation.
 
-Participant Code: user#1              Date: 15/10/2016                	Time: 2130           
+Participant Code: user#1              Date: 15/10/2016                	Time: 2130     
+      
 Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 ------------ | --------------------------------------|----------------------
             | Between 10 to 15 seconds user should be able to sign up an account for the web app.  | 
