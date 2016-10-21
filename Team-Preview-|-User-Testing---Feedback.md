@@ -130,15 +130,15 @@ Once the participant is ready, begin the tasks:
 
 2. Tell user to click on the search icon(top half) to search for a movie review. User should be able to search for a movie    review in less than 5 seconds. Then, click on the movie title to read the review.
 
-3. In less than 5 seconds user should be able to submit a movie review.
+3. In less than 10 seconds user should be able to submit a movie review.
 
 4. Return to the home screen
 
-5. Tell user to click on the search icon(bottom half) to search for a movie reviewer. User should be able to search for a movie reviewer within 5 seconds. Then, click on the reviewer name to read more reviews.
+5. Tell user to click on the search icon(bottom half) to search for a movie reviewer. User should be able to search for a movie reviewer within 10 seconds. Then, click on the reviewer name to read more reviews.
 
 6. Return to home screen
 
-7. Ask user to click on either Following, Review History, Profile or arrow for New Released. This task should be accomplished within 5 seconds.
+7. Ask user to click on either Following, Review History, Profile or arrow for New Released. This task should be accomplished within 8 seconds.
 
 8. Task finished, ask any follow up questions you feel are necessary and thank the user for their participation.
 
