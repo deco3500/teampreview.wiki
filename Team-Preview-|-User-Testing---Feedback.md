@@ -141,3 +141,5 @@ Once the participant is ready, begin the tasks:
 7. Ask user to click on either Following, Review History, Profile or arrow for New Released. This task should be accomplished within 5 seconds.
 
 8. Task finished, ask any follow up questions you feel are necessary and thank the user for their participation.
+
+![screenshot 375](https://cloud.githubusercontent.com/assets/13569667/19582687/00e49c16-977a-11e6-8ade-b4390787c5a6.png)
