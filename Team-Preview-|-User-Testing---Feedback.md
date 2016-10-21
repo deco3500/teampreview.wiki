@@ -146,13 +146,13 @@ Participant Code: user#1              Date: 15/10/2016                	Time: 213
       
 Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 ------------ | --------------------------------------|----------------------
-            | Between 10 to 15 seconds user should be able to sign up an account for the web app.  | 
-             | Tell user to click on the search icon(top half) to search for a movie review. User should be able to search for a movie review in less than 5 seconds. Then, click on the movie title to read the review. |
-            | In less than 10 seconds user should be able to submit a movie review.  | 
-             | Return to the home screen |
-            | Tell user to click on the search icon(bottom half) to search for a movie reviewer. User should be able to search for a movie reviewer within 10 seconds. Then, click on the reviewer name to read more reviews.  | 
-             | Return to home screen |
-            | Ask user to click on either Following, Review History, Profile or arrow for New Released. This task should be accomplished within 8 seconds.  | 
-             | Task finished, ask any follow up questions you feel are necessary and thank the user for their participation. |
+0:00:10 | Between 10 to 15 seconds user should be able to sign up an account for the web app.  | 
+0:00:03 | Tell user to click on the search icon(top half) to search for a movie review. User should be able to search for a movie review in less than 5 seconds. Then, click on the movie title to read the review. |
+0:00:06 | In less than 10 seconds user should be able to submit a movie review.  | 
+0:00:01 | Return to the home screen |
+0:00:08 | Tell user to click on the search icon(bottom half) to search for a movie reviewer. User should be able to search for a movie reviewer within 10 seconds. Then, click on the reviewer name to read more reviews.  | 
+- | Return to home screen |
+0:00:05 | Ask user to click on either Following, Review History, Profile or arrow for New Released. This task should be accomplished within 8 seconds.  | 
+- | Task finished, ask any follow up questions you feel are necessary and thank the user for their participation. |
 
  
