@@ -107,9 +107,7 @@ User was suggesting to have rules or characteristic on how and what review can b
 
 
 
-
-
-# User testing for InVision prototype
+#User testing for InVision prototype
 
 https://projects.invisionapp.com/share/UC8Y6XT4E#/screens
 
@@ -142,7 +140,7 @@ Once the participant is ready, begin the tasks:
 
 8. Task finished, ask any follow up questions you feel are necessary and thank the user for their participation.
 
-###Participant Code: user#1             ###Date: 15/10/2016                ###Time: 2130     
+###Participant Code: user#1             Date: 15/10/2016                Time: 2130     
       
 Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 ------------ | --------------------------------------|----------------------
@@ -166,7 +164,7 @@ General Feedback:
 - Search button is quite confusing
 
 
-###Participant Code: user#2              ###Date: 15/10/2016         	###Time: 2150     
+###Participant Code: user#2              Date: 15/10/2016         	Time: 2150     
       
 Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 ------------ | --------------------------------------|----------------------
@@ -185,7 +183,7 @@ Feedback from user #2:
 - Search button quite confusing, indirect
 
 
-###Participant Code: user#3              ###Date:  15/10/2016       	###Time:   2230   
+###Participant Code: user#3              Date:  15/10/2016       	Time:   2230   
       
 Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 ------------ | --------------------------------------|----------------------
@@ -206,7 +204,7 @@ Feedback from user #3:
 - Website is not crowded, simple to use
 
 
-###Participant Code: user#4             ###Date:  16/10/2016          	###Time: 1630     
+###Participant Code: user#4             Date:  16/10/2016          	Time: 1630     
       
 Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 ------------ | --------------------------------------|----------------------
@@ -227,7 +225,7 @@ Feedback from user #4:
 
 
 
-###Participant Code: user#5             ###Date: 16/10/2016                ###Time:  1705    
+###Participant Code: user#5             Date: 16/10/2016                Time:  1705    
       
 Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 ------------ | --------------------------------------|----------------------
@@ -245,7 +243,7 @@ Feedback from user #5:
 - Every features work as expected
 
 
-###Participant Code: user#6              ###Date: 17/10/2016                	###Time:  1505    
+###Participant Code: user#6              Date: 17/10/2016                	Time:  1505    
       
 Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 ------------ | --------------------------------------|----------------------
