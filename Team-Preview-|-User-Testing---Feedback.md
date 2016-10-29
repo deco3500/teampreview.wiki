@@ -164,6 +164,8 @@ General Feedback:
 - Clickable button should have underline to indicate it’s clickable
 - Search button is quite confusing
 
+
+
 Participant Code: user#2              Date: 15/10/2016         	Time: 2150     
       
 Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
@@ -181,6 +183,8 @@ Feedback from user #2:
 
 - Change to nice background
 - Search button quite confusing, indirect
+
+
 
 Participant Code: user#3              Date:  15/10/2016       	Time:   2230   
       
@@ -221,6 +225,8 @@ Feedback from user #4:
 - Background not appealing
 - Home button reviewer cannot be clicked
 
+
+
 Participant Code: user#5              Date: 16/10/2016                	Time:  1705    
       
 Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
@@ -237,6 +243,8 @@ Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 Feedback from user #5:
 - Website flow is organised nicely
 - Every features work as expected
+
+
 
 Participant Code: user#6              Date: 17/10/2016                	Time:  1505    
       
