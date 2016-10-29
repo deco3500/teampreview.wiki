@@ -155,7 +155,16 @@ Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 0:00:05 | Ask user to click on either Following, Review History, Profile or arrow for New Released. This task should be accomplished within 8 seconds.  | 
 - | Task finished, ask any follow up questions you feel are necessary and thank the user for their participation. |
 
-Participant Code: user#2              Date:                 	Time:      
+Feedback from user #1:
+
+Website Flow:
+- Layout is organized and well arranged
+- User friendly on how to give review
+General Feedback:
+- Clickable button should have underline to indicate it’s clickable
+- Search button is quite confusing
+
+Participant Code: user#2              Date: 15/10/2016         	Time: 2150     
       
 Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 ------------ | --------------------------------------|----------------------
@@ -168,7 +177,12 @@ Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 0:00:01 | Ask user to click on either **Following**, Review History, Profile or arrow for New Released. This task should be accomplished within 8 seconds.  | 
 - | Task finished, ask any follow up questions you feel are necessary and thank the user for their participation. |
 
-Participant Code: user#3              Date:                 	Time:      
+Feedback from user #2:
+
+- Change to nice background
+- Search button quite confusing, indirect
+
+Participant Code: user#3              Date:  15/10/2016       	Time:   2230   
       
 Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 ------------ | --------------------------------------|----------------------
@@ -181,7 +195,14 @@ Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 0:00:01 | Ask user to click on either Following, Review History, **Profile** or arrow for New Released. This task should be accomplished within 8 seconds.  | 
 - | Task finished, ask any follow up questions you feel are necessary and thank the user for their participation. |
 
-Participant Code: user#4              Date:                 	Time:      
+Feedback from user #3:
+
+- Link that is clickable not indicate that it is clickable, should put line or something to show them
+- Typing error
+- Sign up too simple. Should have more option
+- Website is not crowded, simple to use
+
+Participant Code: user#4              Date:  16/10/2016          	Time: 1630     
       
 Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 ------------ | --------------------------------------|----------------------
@@ -194,7 +215,13 @@ Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 0:00:05 | Ask user to click on either Following, Review History, **Profile** or arrow for New Released. This task should be accomplished within 8 seconds.  | 
 - | Task finished, ask any follow up questions you feel are necessary and thank the user for their participation. |
 
-Participant Code: user#5              Date:                 	Time:      
+Feedback from user #4:
+
+- Button search is quite confusing, half for movie search & half reviewer search
+- Background not appealing
+- Home button reviewer cannot be clicked
+
+Participant Code: user#5              Date: 16/10/2016                	Time:  1705    
       
 Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 ------------ | --------------------------------------|----------------------
@@ -207,7 +234,11 @@ Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 0:00:06 | Ask user to click on either Following, Review History, **Profile** or arrow for New Released. This task should be accomplished within 8 seconds.  | 
 - | Task finished, ask any follow up questions you feel are necessary and thank the user for their participation. |
 
-Participant Code: user#6              Date: /10/2016                	Time:      
+Feedback from user #5:
+- Website flow is organised nicely
+- Every features work as expected
+
+Participant Code: user#6              Date: 17/10/2016                	Time:  1505    
       
 Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 ------------ | --------------------------------------|----------------------
@@ -219,6 +250,16 @@ Time (h:mm:ss) | Activity or Summary of Participant’s | Comments by Observer
 / | Return to home screen |User is not able to return home because of button functionality
 0:00:03 | Ask user to click on either Following, Review History, **Profile** or arrow for New Released. This task should be accomplished within 8 seconds.  | 
 - | Task finished, ask any follow up questions you feel are necessary and thank the user for their participation. |
+
+Feedback from user #6:
+Feed Style: Rating vs Review Comment Focus
+- Rating more easy for user that is lazy to write and read
+Website Flow:
+- A little bit confused on which button to click
+- User friendly on how to give review
+General Feedback:
+Navigation is quite confusing because not sure on which to click
+
 
 
 
