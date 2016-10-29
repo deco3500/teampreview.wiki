@@ -112,16 +112,20 @@ User was suggesting to have rules or characteristic on how and what review can b
 https://projects.invisionapp.com/share/UC8Y6XT4E#/screens
 
 **Test protocol**
-Preparation before participant arrives
+
+Preparation before participant arrives:
 Open the prototype on InVision app and explain that this is not a fully functional website, only a high fidelity website prototype.
  
 **Introduction**
+
 Assuming the participant already knows you, explain the general idea of the web app and how the user will be participating.
   
 **Instructions**
+
 Read out the task instructions to the participant specifying time limits if necessary. Take notes while they perform the task. 
  
 **Observation task**
+
 Once the participant is ready, begin the tasks:
 
 1. With no more than 10 to 15 seconds user should be able to sign up an account for the web app. 
