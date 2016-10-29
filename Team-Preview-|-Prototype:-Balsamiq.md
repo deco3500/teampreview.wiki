@@ -22,6 +22,11 @@ This is the design of a movie page. So users will see this page when they pick a
 
 ![movie](https://cloud.githubusercontent.com/assets/12963262/19372189/fd578162-91fc-11e6-8b54-b279116ed27b.png)
 
+### User Profile Page
+This is the update profile page, included movie genre of the user preference. So other reviewers will know what kind of movie genre this specific user prefer on movie reviewing.
+
+![screenshot 384](https://cloud.githubusercontent.com/assets/13569667/19826918/5be856ae-9ddb-11e6-8802-599b38a9e7df.png)
+
 ### Reviewer Profile Page
 This is the profile page of a reviewer where users can see more details about reviewers and also their latest reviews.
 
