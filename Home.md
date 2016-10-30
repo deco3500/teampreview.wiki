@@ -42,3 +42,15 @@ In saying that we opened up our audience to regular/casual people who look at re
 
 We chose our final prototype to be designed on InVision as a high-fidelity version. There were few limitations, although we managed to get most of our features to be exhibited there are limitations on how we showed them due to InVisions features. In saying that this prototype proved to be quite useful as it exhibited what we liked in a high-fidelity version in comparison to our balsamiq low-fidelity version. Some specific features that we couldn't really show was how recommendations would be personalised on an algorithmic level. Due to the fact that this prototype only allows us to link pages to other pages we were only able to show how the recommendation process would work through a taste test page where users are able to pick what genres they are into and rate movies within those genres.
 
+
+#Task Done by Each Member
+
+## Angus Wood
+
+
+## Kevin Leong
+Kevin compiled all documentation of the processes in the github wiki. He also did user testing aswell as aid in coding the promotional website for the prototype.
+
+## Fatin Shahrol
+
+## Joy Zhang
