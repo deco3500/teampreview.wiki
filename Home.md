@@ -46,7 +46,7 @@ We chose our final prototype to be designed on InVision as a high-fidelity versi
 #Task Done by Each Member
 
 ## Angus Wood
-
+Worked on coding and content of the promotional website as well as designing some pages for the low fidelity balsamiq prototype. Also conducted a user testing session for a version of the balsamiq prototype.
 
 ## Kevin Leong
 Kevin compiled all documentation of the processes in the github wiki. He also did user testing aswell as aid in coding the promotional website for the prototype aswell as design some pages on the low-fidelity balsamiq prototype.
