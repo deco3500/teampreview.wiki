@@ -52,5 +52,6 @@ We chose our final prototype to be designed on InVision as a high-fidelity versi
 Kevin compiled all documentation of the processes in the github wiki. He also did user testing aswell as aid in coding the promotional website for the prototype aswell as design some pages on the low-fidelity balsamiq prototype.
 
 ## Fatin Shahrol
+In-charged of user testing for high fidelity prototpye- InVision app. Added a test protocol and user testing results and feedback on wiki https://github.com/deco3500/teampreview/wiki/Team-Preview-%7C-User-Testing---Feedback. Also, did a few user testing for low fidelity prototype and designed a few pages for the low fidelity balsamiq prototype (profile page(s) and Write a review page). 
 
 ## Joy Zhang
