@@ -49,7 +49,7 @@ We chose our final prototype to be designed on InVision as a high-fidelity versi
 
 
 ## Kevin Leong
-Kevin compiled all documentation of the processes in the github wiki. He also did user testing aswell as aid in coding the promotional website for the prototype.
+Kevin compiled all documentation of the processes in the github wiki. He also did user testing aswell as aid in coding the promotional website for the prototype aswell as design some pages on the low-fidelity balsamiq prototype.
 
 ## Fatin Shahrol
 
