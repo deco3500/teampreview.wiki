@@ -55,3 +55,4 @@ Kevin compiled all documentation of the processes in the github wiki. He also di
 In-charged of user testing for high fidelity prototpye- InVision app. Added a test protocol and user testing results and feedback on wiki https://github.com/deco3500/teampreview/wiki/Team-Preview-%7C-User-Testing---Feedback. Also, did a few user testing for low fidelity prototype and designed a few pages for the low fidelity balsamiq prototype (profile page(s) and Write a review page). 
 
 ## Joy Zhang
+Worked on balsamiq prototype and Invision prototype aswell doing user testing for both prototypes.
